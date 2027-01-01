@@ -1,10 +1,16 @@
-# Subata-2.4.7-Lite
+# Subata-2.4.8-Lite
 
 一个 Wizard101 Windows 启动器。**只需安装一份 Wizard101，就能用官网账号和 Steam 账号登录，或在「全部」中混合启动。** 安装器和启动器均支持中文与 English。
 
 [Windows 下载页](http://101.43.174.221:3001/file/subataLite/index.html) · [GitHub Releases](https://github.com/adquantum/Subata-launcher/releases) · [English](#english)
 
 ![Subata Lite 混合登录与汉化选项](http://101.43.174.221:3001/file/subataLite/docs/login-zh.png)
+
+## 系统与兼容启动
+
+- 需要 x64 Windows 和 [.NET Framework 4.6.2 或以上](https://dotnet.microsoft.com/download/dotnet-framework/net462)。建议使用 Windows 10 或 11，完整界面需要 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+- Windows 7 SP1、8 和 8.1 默认采用简易登录，需先满足运行库要求。微软已停止为这些系统更新 [WebView2](https://blogs.windows.com/msedgedev/2022/12/09/microsoft-edge-and-webview2-ending-support-for-windows-7-and-windows-8-8-1/)。游戏、Steam 和网页验证各有系统要求，旧系统可能无法完成登录。
+- 界面白屏时先退出启动器，再从开始菜单打开 **Subata Lite (Basic)**，选择游戏目录和语言，点 **更新补丁**，完成后点 **登录**。离线模式只使用已校验的本地补丁。需要网页解锁时仍需 WebView2。
 
 ## 第一步 · 从 Steam 安装 Wizard101
 
@@ -38,6 +44,9 @@
 | 英文版 | 英文游戏界面，保留中文聊天支持 |
 | 全中文 | 全量汉化 |
 | 剧情中文 | 剧情汉化 |
+| 德语 | 德语补丁 |
+
+也可以从「补丁」页直接安装或更新，点「使用」同步到登录框。
 
 在登录窗口选语言，按提示下载并校验补丁，再点 **登录** 让启动器把所选补丁应用到游戏安装目录。**应用成功后，从 Steam、官方启动器或 Subata 打开这同一份游戏，都会读取已汉化的游戏文件。** 仅安装 Subata 不会修改游戏语言。Steam 验证文件、游戏更新或修复可能覆盖补丁，遇到这种情况，在 Subata 重新应用即可。
 
@@ -49,9 +58,9 @@
 
 Choose **Official** for an official-site account, regardless of where you downloaded the game. For a Steam-channel account, choose **Steam** and sign in to the matching Steam account. **All** lets you select both types. With no account selected, **Direct sign-in** accepts a temporary account. Either channel can disable **Track playtime in Steam**. Steam-channel sign-in still uses a ticket issued by Steam.
 
-Choose **English**, **Full Chinese** or **Chinese Story**, update the patch if prompted, then sign in to apply it. The patch is written to the game's installation folder. It continues to work when you open that same installation through Steam or the official launcher. Reapply it if a game update or file verification overwrites it.
+Choose **English**, **Full Chinese**, **Chinese Story** or **German**, update the patch if prompted, then sign in to apply it. The patch is written to the game's installation folder. It continues to work when you open that same installation through Steam or the official launcher. Reapply it if a game update or file verification overwrites it.
 
 ![English interface and game language options](http://101.43.174.221:3001/file/subataLite/docs/login-en.png)
 
-Supports **64-bit Windows 10 and 11**. The installer runs per user and uses the Microsoft WebView2 Runtime. This repository distributes the Windows installer and its documentation.
+Requires x64 Windows and .NET Framework 4.6.2 or later. Windows 10 and 11 with WebView2 are recommended. Windows 7 SP1, 8 and 8.1 default to basic mode if prerequisites are met. For a blank screen, exit the launcher and open **Subata Lite (Basic)** from Start. Web verification still requires WebView2. Older systems may not support the game, Steam or verification. This repository distributes the Windows installer and its documentation.
 
